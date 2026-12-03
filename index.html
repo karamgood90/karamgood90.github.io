@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>무료 온라인 계산기 | 사용법·키보드 단축키 안내</title>
+<meta name="description" content="설치 없이 브라우저에서 바로 쓰는 무료 온라인 계산기입니다. 사칙연산, 백분율, 부호 전환, 계산 기록과 키보드 단축키를 지원하며 PC와 모바일에서 모두 사용할 수 있습니다.">
+<meta name="google-adsense-account" content="ca-pub-3411604664304040">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://karamgood90.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="무료 온라인 계산기 | 사용법·키보드 단축키 안내">
+<meta property="og:description" content="설치 없이 브라우저에서 바로 쓰는 무료 온라인 계산기. 사칙연산, 백분율, 계산 기록, 키보드 단축키를 지원합니다.">
+<meta property="og:url" content="https://karamgood90.github.io/">
+<meta property="og:locale" content="ko_KR">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Ctext x='32' y='43' font-size='32' text-anchor='middle' fill='%23fff' font-family='sans-serif'%3E%3D%3C/text%3E%3C/svg%3E">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3411604664304040" crossorigin="anonymous"></script>
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --panel: #ffffff;
+    --text: #111318;
+    --text-muted: #5b6270;
+    --border: rgba(17, 19, 24, 0.09);
+    --accent: #2563eb;
+    --accent-dark: #1d4ed8;
+    --soft: #eef2fb;
+    --code-bg: #f1f3f7;
+    --shadow: 0 1px 2px rgba(17, 19, 24, 0.06), 0 8px 24px rgba(17, 19, 24, 0.05);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0d0f14;
+      --panel: #161922;
+      --text: #f3f4f6;
+      --text-muted: #a3aab8;
+      --border: rgba(255, 255, 255, 0.09);
+      --accent: #3b82f6;
+      --accent-dark: #2563eb;
+      --soft: #1a2233;
+      --code-bg: #1e222d;
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 24px rgba(0, 0, 0, 0.25);
+    }
+  }
+
+  * { box-sizing: border-box; }
+
+  html { -webkit-text-size-adjust: 100%; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", system-ui, "Malgun Gothic", sans-serif;
+    font-size: 16px;
+    line-height: 1.75;
+    letter-spacing: -0.01em;
+  }
+
+  a { color: var(--accent); }
+  a:hover { color: var(--accent-dark); }
+
+  .wrap {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  header.site {
+    border-bottom: 1px solid var(--border);
+    background: var(--panel);
+  }
+
+  header.site .wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    min-height: 64px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    font-size: 17px;
+    color: var(--text);
+    text-decoration: none;
+    letter-spacing: -0.02em;
+  }
+
+  .brand .mark {
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 10px;
+    background: var(--accent);
+    color: #fff;
+    font-size: 17px;
+    font-weight: 700;
+  }
+
+  nav.top { display: flex; gap: 18px; font-size: 14px; }
+  nav.top a { color: var(--text-muted); text-decoration: none; }
+  nav.top a:hover { color: var(--text); }
+
+  @media (max-width: 520px) {
+    nav.top { display: none; }
+  }
+
+  main { display: block; }
+
+  .hero {
+    padding: 56px 0 40px;
+    text-align: center;
+  }
+
+  .badge {
+    display: inline-block;
+    margin-bottom: 18px;
+    padding: 5px 14px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--panel);
+    color: var(--text-muted);
+    font-size: 13px;
+    font-weight: 600;
+  }
+
+  h1 {
+    margin: 0 0 16px;
+    font-size: clamp(28px, 6vw, 42px);
+    line-height: 1.28;
+    letter-spacing: -0.035em;
+  }
+
+  .lede {
+    margin: 0 auto 30px;
+    max-width: 620px;
+    color: var(--text-muted);
+    font-size: clamp(15px, 2.4vw, 17px);
+  }
+
+  .cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-width: 232px;
+    padding: 17px 30px;
+    border-radius: 16px;
+    background: var(--accent);
+    color: #fff;
+    font-size: 17px;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 10px 24px rgba(37, 99, 235, 0.28);
+    transition: transform 0.08s ease, background-color 0.12s ease;
+  }
+
+  .cta:hover { background: var(--accent-dark); color: #fff; }
+  .cta:active { transform: scale(0.98); }
+
+  .cta-sub {
+    margin: 14px 0 0;
+    color: var(--text-muted);
+    font-size: 13px;
+  }
+
+  section.block {
+    padding: 44px 0;
+    border-top: 1px solid var(--border);
+  }
+
+  h2 {
+    margin: 0 0 8px;
+    font-size: clamp(21px, 3.4vw, 26px);
+    line-height: 1.4;
+    letter-spacing: -0.025em;
+  }
+
+  h3 {
+    margin: 0 0 6px;
+    font-size: 16px;
+    letter-spacing: -0.015em;
+  }
+
+  .sub {
+    margin: 0 0 26px;
+    color: var(--text-muted);
+    font-size: 15px;
+  }
+
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 14px;
+  }
+
+  .card {
+    padding: 20px 20px 18px;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background: var(--panel);
+  }
+
+  .card .icon {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    margin-bottom: 12px;
+    border-radius: 11px;
+    background: var(--soft);
+    font-size: 17px;
+  }
+
+  .card p { margin: 0; color: var(--text-muted); font-size: 14.5px; line-height: 1.7; }
+
+  ol.steps {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: step;
+    display: grid;
+    gap: 16px;
+  }
+
+  ol.steps li {
+    position: relative;
+    padding-left: 46px;
+    counter-increment: step;
+  }
+
+  ol.steps li::before {
+    content: counter(step);
+    position: absolute;
+    left: 0;
+    top: 2px;
+    display: grid;
+    place-items: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 999px;
+    background: var(--accent);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+  ol.steps p { margin: 2px 0 0; color: var(--text-muted); font-size: 15px; }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow: hidden;
+  }
+
+  caption {
+    caption-side: bottom;
+    padding-top: 10px;
+    color: var(--text-muted);
+    font-size: 13px;
+    text-align: left;
+  }
+
+  th, td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--border); }
+  th { background: var(--soft); font-size: 14px; font-weight: 600; }
+  tr:last-child td { border-bottom: none; }
+
+  kbd {
+    display: inline-block;
+    min-width: 26px;
+    padding: 2px 7px;
+    border: 1px solid var(--border);
+    border-bottom-width: 2px;
+    border-radius: 6px;
+    background: var(--code-bg);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 13px;
+    line-height: 1.5;
+    text-align: center;
+  }
+
+  details {
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: var(--panel);
+    padding: 0 18px;
+    margin-bottom: 10px;
+  }
+
+  details[open] { padding-bottom: 14px; }
+
+  summary {
+    cursor: pointer;
+    padding: 15px 0;
+    font-weight: 600;
+    font-size: 15.5px;
+    list-style: none;
+  }
+
+  summary::-webkit-details-marker { display: none; }
+
+  summary::after {
+    content: "+";
+    float: right;
+    color: var(--text-muted);
+    font-weight: 400;
+  }
+
+  details[open] summary::after { content: "−"; }
+
+  details p { margin: 0; color: var(--text-muted); font-size: 15px; }
+
+  .note {
+    margin: 18px 0 0;
+    padding: 16px 18px;
+    border-left: 3px solid var(--accent);
+    border-radius: 0 12px 12px 0;
+    background: var(--soft);
+    color: var(--text-muted);
+    font-size: 14.5px;
+  }
+
+  .note strong { color: var(--text); }
+
+  .policy h3 { margin-top: 22px; }
+  .policy ul { margin: 6px 0 0; padding-left: 20px; color: var(--text-muted); font-size: 15px; }
+  .policy li { margin: 4px 0; }
+  .policy p { color: var(--text-muted); font-size: 15px; }
+
+  footer.site {
+    margin-top: 10px;
+    padding: 30px 0 44px;
+    border-top: 1px solid var(--border);
+    color: var(--text-muted);
+    font-size: 13.5px;
+  }
+
+  footer.site .wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 24px;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  footer.site nav { display: flex; flex-wrap: wrap; gap: 16px; }
+  footer.site a { color: var(--text-muted); text-decoration: none; }
+  footer.site a:hover { color: var(--text); text-decoration: underline; }
+
+  .skip {
+    position: absolute;
+    left: -9999px;
+  }
+  .skip:focus {
+    left: 16px;
+    top: 16px;
+    z-index: 10;
+    padding: 10px 16px;
+    border-radius: 10px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/"><span class="mark">=</span><span>계산기 도구</span></a>
+    <nav class="top" aria-label="주요 메뉴">
+      <a href="#features">주요 기능</a>
+      <a href="#guide">사용 방법</a>
+      <a href="#shortcuts">단축키</a>
+      <a href="#faq">자주 묻는 질문</a>
+      <a href="/calculator/">계산기 열기</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+
+    <section class="hero">
+      <span class="badge">무료 · 설치 없이 · 회원가입 없음</span>
+      <h1>브라우저에서 바로 쓰는<br>무료 온라인 계산기</h1>
+      <p class="lede">
+        사칙연산부터 백분율 계산까지, 복잡한 설정 없이 눌러서 바로 쓰는 기본 계산기입니다.
+        계산 기록이 브라우저에 남아 이전 결과를 다시 불러올 수 있고, 키보드만으로도 입력할 수 있습니다.
+      </p>
+      <a class="cta" href="/calculator/">계산기 열기 <span aria-hidden="true">→</span></a>
+      <p class="cta-sub">PC·태블릿·스마트폰 어디서나 같은 화면으로 동작합니다.</p>
+    </section>
+
+    <section class="block" id="features">
+      <h2>주요 기능</h2>
+      <p class="sub">일상 계산에 필요한 것만 담았습니다. 군더더기 없이 빠르게 동작합니다.</p>
+      <div class="cards">
+        <article class="card">
+          <div class="icon" aria-hidden="true">＋</div>
+          <h3>사칙연산</h3>
+          <p>더하기, 빼기, 곱하기, 나누기를 연속으로 계산합니다. 연산자가 바뀌면 앞의 계산 결과가 바로 반영됩니다.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">％</div>
+          <h3>백분율과 부호 전환</h3>
+          <p><kbd>%</kbd> 키로 입력값을 100으로 나눈 비율을 구하고, <kbd>±</kbd> 키로 음수와 양수를 바꿀 수 있습니다.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">↺</div>
+          <h3>계산 기록</h3>
+          <p>최근 계산 30건을 저장하고, 기록을 누르면 그 결과를 다음 계산에 바로 이어서 쓸 수 있습니다.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">⌨</div>
+          <h3>키보드 입력</h3>
+          <p>숫자 키와 연산 기호, <kbd>Enter</kbd>, <kbd>Backspace</kbd>로 마우스 없이 계산합니다. 노트북 작업 중에 편합니다.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◐</div>
+          <h3>다크 모드 자동 전환</h3>
+          <p>기기나 브라우저의 화면 설정에 맞춰 밝은 화면과 어두운 화면이 자동으로 바뀝니다.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">▤</div>
+          <h3>큰 화면에서는 기록을 옆에</h3>
+          <p>넓은 화면에서는 계산 기록이 계산기 옆에 나란히 표시되고, 좁은 화면에서는 버튼으로 열고 닫습니다.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="block" id="guide">
+      <h2>사용 방법</h2>
+      <p class="sub">처음 열어도 설명 없이 쓸 수 있지만, 몇 가지만 알면 훨씬 빨라집니다.</p>
+      <ol class="steps">
+        <li>
+          <h3>계산기 화면을 엽니다</h3>
+          <p>위의 <strong>계산기 열기</strong> 버튼을 누르면 <a href="/calculator/">/calculator/</a> 페이지에서 계산기가 바로 시작됩니다. 앱 설치나 로그인은 필요하지 않습니다.</p>
+        </li>
+        <li>
+          <h3>숫자와 연산자를 차례로 누릅니다</h3>
+          <p>화면 아래 키패드를 누르거나 키보드로 입력합니다. 예를 들어 <kbd>1</kbd><kbd>2</kbd><kbd>+</kbd><kbd>3</kbd><kbd>=</kbd> 순서로 누르면 15가 표시됩니다.</p>
+        </li>
+        <li>
+          <h3>결과를 확인하고 이어서 계산합니다</h3>
+          <p><kbd>=</kbd>를 누르면 결과가 확정되고 계산 기록에 한 줄이 추가됩니다. 결과가 나온 뒤 숫자를 누르면 그 숫자부터 새로운 계산이 시작됩니다.</p>
+        </li>
+        <li>
+          <h3>필요하면 이전 결과를 불러옵니다</h3>
+          <p>화면의 <strong>계산 기록</strong> 버튼을 눌러 목록을 열고 원하는 항목을 누르면, 그 결과가 현재 값으로 들어옵니다.</p>
+        </li>
+      </ol>
+      <p class="note">
+        <strong>지우기 동작 안내</strong> — 계산 중에 <strong>C</strong>가 표시되면 진행 중인 식은 그대로 두고 현재 입력한 숫자만 지우고, <strong>AC</strong>가 표시되면 계산 중이던 식과 결과를 모두 초기화합니다.
+        나누기에서 0으로 나누면 결과 자리에 <strong>오류</strong>가 표시되며, 숫자를 다시 누르면 새 계산이 시작됩니다.
+      </p>
+    </section>
+
+    <section class="block" id="shortcuts">
+      <h2>키보드 단축키</h2>
+      <p class="sub">계산기 화면이 열려 있을 때 키보드에서 바로 사용할 수 있는 키입니다.</p>
+      <table>
+        <caption>* 키보드 배열에 따라 일부 기호는 <kbd>Shift</kbd>를 함께 눌러야 입력됩니다.</caption>
+        <thead>
+          <tr>
+            <th scope="col">키</th>
+            <th scope="col">동작</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><kbd>0</kbd>–<kbd>9</kbd>, <kbd>.</kbd></td><td>숫자와 소수점 입력</td></tr>
+          <tr><td><kbd>+</kbd> <kbd>-</kbd> <kbd>*</kbd> <kbd>/</kbd></td><td>더하기, 빼기, 곱하기, 나누기</td></tr>
+          <tr><td><kbd>Enter</kbd> 또는 <kbd>=</kbd></td><td>계산 결과 확정</td></tr>
+          <tr><td><kbd>Backspace</kbd></td><td>마지막 숫자 한 자리 지우기</td></tr>
+          <tr><td><kbd>Esc</kbd></td><td>입력한 내용 모두 지우기(AC)</td></tr>
+          <tr><td><kbd>%</kbd></td><td>입력값을 백분율로 바꾸기</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="block">
+      <h2>이런 때 쓰기 좋습니다</h2>
+      <p class="sub">계산이 필요하지만 프로그램을 새로 켜기는 번거로울 때, 브라우저 탭 하나면 충분합니다.</p>
+      <div class="cards">
+        <article class="card">
+          <h3>장보기·생활 계산</h3>
+          <p>장바구니 합계, 할인율이 적용된 가격, 더치페이로 나눌 금액처럼 짧은 계산을 빠르게 끝낼 수 있습니다.</p>
+        </article>
+        <article class="card">
+          <h3>업무 중 간단한 검산</h3>
+          <p>문서나 표를 작성하다가 숫자를 확인할 때, 다른 창을 열지 않고 계산기 탭으로 오가며 확인합니다.</p>
+        </article>
+        <article class="card">
+          <h3>수업·과제</h3>
+          <p>중간 계산 결과를 기록으로 남겨 두면, 앞선 값을 다시 입력하지 않고 이어서 계산할 수 있습니다.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="block" id="faq">
+      <h2>자주 묻는 질문</h2>
+      <p class="sub">계산기를 쓰면서 가장 많이 나오는 질문을 모았습니다.</p>
+
+      <details>
+        <summary>계산 결과가 맞는지 어떻게 확인하나요?</summary>
+        <p>이 계산기는 입력한 순서대로 차례로 계산하는 기본형입니다. 그래서 <kbd>2</kbd><kbd>+</kbd><kbd>3</kbd><kbd>×</kbd><kbd>4</kbd>는 곱셈을 먼저 하지 않고 (2+3)×4로 계산되어 20이 됩니다. 곱셈·나눗셈을 먼저 계산해야 하는 식은 곱셈 부분을 먼저 끝낸 뒤 그 결과를 더하는 식으로 두 번에 나누어 계산해 주세요.</p>
+      </details>
+      <details>
+        <summary>계산 기록은 어디에 저장되나요?</summary>
+        <p>기록은 서버가 아니라 현재 쓰고 있는 브라우저의 저장 공간에만 남습니다. 그래서 다른 기기나 다른 브라우저에서는 보이지 않고, 브라우저의 인터넷 사용 기록이나 사이트 데이터를 지우면 함께 사라집니다.</p>
+      </details>
+      <details>
+        <summary>기록을 지우고 싶습니다.</summary>
+        <p>계산 기록 목록을 열면 <strong>비우기</strong> 버튼이 있습니다. 이 버튼을 누르면 저장된 기록이 모두 삭제됩니다.</p>
+      </details>
+      <details>
+        <summary>오프라인에서도 쓸 수 있나요?</summary>
+        <p>한 번 페이지를 열어 둔 상태라면 인터넷 연결이 끊겨도 화면의 계산기는 계속 동작합니다. 계산 자체는 모두 사용하는 기기 안에서 이루어집니다.</p>
+      </details>
+      <details>
+        <summary>휴대폰에서도 같은 방식으로 쓰나요?</summary>
+        <p>같습니다. 화면 너비에 맞춰 키패드 크기가 조정되고, 계산 기록은 <strong>계산 기록</strong> 버튼을 눌러 여는 창으로 표시됩니다. 넓은 화면에서는 기록이 계산기 옆에 나란히 놓입니다.</p>
+      </details>
+      <details>
+        <summary>설치하거나 회원가입해야 하나요?</summary>
+        <p>아니요. 이 사이트의 계산기는 설치 파일도, 계정도 필요하지 않습니다. 브라우저 주소만 알면 누구나 같은 화면을 쓸 수 있습니다.</p>
+      </details>
+      <details>
+        <summary>광고가 표시되나요?</summary>
+        <p>이 사이트는 무료로 운영되며, 운영 비용을 위해 Google AdSense를 통한 광고가 표시될 수 있습니다. 광고는 페이지 내용과 별개로 표시되며, 계산 결과에는 영향을 주지 않습니다.</p>
+      </details>
+    </section>
+
+    <section class="block policy" id="privacy">
+      <h2>개인정보처리방침 및 문의</h2>
+      <p>이 사이트는 계산 도구 하나를 제공하기 위해 만든 정적 웹사이트입니다. 회원가입, 로그인, 결제 기능이 없으며 이름·전화번호·주민등록번호 같은 개인 식별 정보를 입력받지 않습니다.</p>
+
+      <h3>수집하는 정보</h3>
+      <ul>
+        <li>계산기에 입력한 숫자와 계산 기록은 사용자의 브라우저 안에서만 처리되고 외부로 전송되지 않습니다.</li>
+        <li>사이트 운영자는 방문자의 계산 내용을 볼 수 없으며 별도의 회원 데이터베이스를 두지 않습니다.</li>
+        <li>페이지 접속 기록과 광고 노출에 관한 정보는 아래의 제3자 서비스가 자체 정책에 따라 처리할 수 있습니다.</li>
+      </ul>
+
+      <h3>쿠키와 광고</h3>
+      <ul>
+        <li>이 사이트는 Google AdSense를 사용하며, Google과 그 파트너는 쿠키를 사용해 이전 방문 기록을 바탕으로 광고를 게재할 수 있습니다.</li>
+        <li>Google의 광고 쿠키 사용에 대한 자세한 내용과 맞춤 광고 설정은 <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google 광고 정책 안내</a>에서 확인할 수 있습니다.</li>
+        <li>맞춤 광고를 원하지 않는 경우 <a href="https://adssettings.google.com/" target="_blank" rel="noopener">Google 광고 설정</a>에서 직접 해제할 수 있습니다.</li>
+        <li>브라우저 설정에서 쿠키 저장을 막을 수 있으며, 이 경우 일부 광고가 맞춤형이 아닌 일반 광고로 표시됩니다.</li>
+      </ul>
+
+      <h3>문의</h3>
+      <p>오류 신고, 기능 제안, 그 밖의 문의는 <a href="https://github.com/karamgood90/calculator/issues" target="_blank" rel="noopener">GitHub 저장소의 이슈</a>로 남겨 주세요. 확인되는 대로 순서대로 반영하겠습니다.</p>
+      <p class="cta-sub">시행일: 2026년 12월 3일</p>
+    </section>
+
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>© 2026 계산기 도구 · 무료로 제공되는 온라인 계산기</span>
+    <nav aria-label="바닥글 메뉴">
+      <a href="/calculator/">계산기</a>
+      <a href="#privacy">개인정보처리방침</a>
+      <a href="#faq">자주 묻는 질문</a>
+      <a href="/sitemap.xml">사이트맵</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
